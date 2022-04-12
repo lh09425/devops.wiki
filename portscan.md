@@ -1,6 +1,5 @@
 #!/usr/bin/python
 # -*- coding: UTF-8 -*-
-# https://www.jb51.net/article/219526.htm
 import socket
 from datetime import datetime
 from multiprocessing.dummy import Pool as ThreadPool
